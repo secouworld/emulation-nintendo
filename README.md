@@ -7,6 +7,11 @@
 ## Description
 Ressources et outils de gestion pour les systèmes Nintendo.
 
+## Ressources disponibles
+
+- [Guide de démarrage](docs/DEMARRER.md) : sélection de projets et limites de couverture.
+- [Ressources et licences](RESSOURCES.md) : références officielles et conditions distinctes des jeux.
+
 ## Domaines / Métiers / Consoles concernés
 - NES
 - SNES
@@ -27,7 +32,7 @@ Ressources et outils de gestion pour les systèmes Nintendo.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide et références disponibles; inventaire et configuration automatiques restent prévus.
 
 ## Classement et suivi
 
@@ -49,5 +54,5 @@ Ressources et outils de gestion pour les systèmes Nintendo.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Les outils d'inventaire et de configuration automatiques restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
