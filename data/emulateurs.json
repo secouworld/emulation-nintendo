@@ -43,6 +43,20 @@
     "systemes": "Wii U"
   },
   {
+    "slug": "desmume",
+    "nom": "DeSmuME",
+    "famille": "Nintendo",
+    "site": "https://desmume.org/",
+    "depot": "https://github.com/TASEmulators/desmume",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Nintendo DS"
+  },
+  {
     "slug": "dolphin",
     "nom": "Dolphin",
     "famille": "Nintendo",
@@ -56,6 +70,34 @@
       "Android"
     ],
     "systemes": "GameCube, Wii"
+  },
+  {
+    "slug": "fceux",
+    "nom": "FCEUX",
+    "famille": "Nintendo",
+    "site": "https://fceux.com/",
+    "depot": "https://github.com/TASEmulators/fceux",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "NES / Famicom (outils TAS/débogage)"
+  },
+  {
+    "slug": "gambatte",
+    "nom": "Gambatte",
+    "famille": "Nintendo",
+    "site": "https://github.com/sinamas/gambatte",
+    "depot": "https://github.com/sinamas/gambatte",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "via RetroArch"
+    ],
+    "systemes": "Game Boy, Game Boy Color"
   },
   {
     "slug": "melonds",
@@ -128,6 +170,32 @@
     "systemes": "NES / Famicom"
   },
   {
+    "slug": "project64",
+    "nom": "Project64",
+    "famille": "Nintendo",
+    "site": "https://www.pj64-emu.com/",
+    "depot": "https://github.com/project64/project64",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Nintendo 64"
+  },
+  {
+    "slug": "sameboy",
+    "nom": "SameBoy",
+    "famille": "Nintendo",
+    "site": "https://sameboy.github.io/",
+    "depot": "https://github.com/LIJI32/SameBoy",
+    "licence": "MIT",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Game Boy, Game Boy Color"
+  },
+  {
     "slug": "snes9x",
     "nom": "Snes9x",
     "famille": "Nintendo",
@@ -140,5 +208,19 @@
       "macOS"
     ],
     "systemes": "Super Nintendo"
+  },
+  {
+    "slug": "vba-m",
+    "nom": "VisualBoyAdvance-M",
+    "famille": "Nintendo",
+    "site": "https://vba-m.com/",
+    "depot": "https://github.com/visualboyadvance-m/visualboyadvance-m",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Game Boy, GBC, GBA"
   }
 ]
