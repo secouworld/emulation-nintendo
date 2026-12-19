@@ -1,0 +1,144 @@
+[
+  {
+    "slug": "azahar",
+    "nom": "Azahar",
+    "famille": "Nintendo",
+    "site": "https://azahar-emu.org/",
+    "depot": "https://github.com/azahar-emu/azahar",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "Nintendo 3DS"
+  },
+  {
+    "slug": "bsnes",
+    "nom": "bsnes",
+    "famille": "Nintendo",
+    "site": "https://github.com/bsnes-emu/bsnes",
+    "depot": "https://github.com/bsnes-emu/bsnes",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Super Nintendo / Super Famicom (précision cycle)"
+  },
+  {
+    "slug": "cemu",
+    "nom": "Cemu",
+    "famille": "Nintendo",
+    "site": "https://cemu.info/",
+    "depot": "https://github.com/cemu-project/Cemu",
+    "licence": "MPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Wii U"
+  },
+  {
+    "slug": "dolphin",
+    "nom": "Dolphin",
+    "famille": "Nintendo",
+    "site": "https://dolphin-emu.org/",
+    "depot": "https://github.com/dolphin-emu/dolphin",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "GameCube, Wii"
+  },
+  {
+    "slug": "melonds",
+    "nom": "melonDS",
+    "famille": "Nintendo",
+    "site": "https://melonds.kuribo64.net/",
+    "depot": "https://github.com/melonDS-emu/melonDS",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Nintendo DS / DSi"
+  },
+  {
+    "slug": "mesen",
+    "nom": "Mesen",
+    "famille": "Nintendo",
+    "site": "https://www.mesen.ca/",
+    "depot": "https://github.com/SourMesen/Mesen2",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "NES/Famicom, SNES, Game Boy/GBC, GBA, PC Engine, SMS, WonderSwan"
+  },
+  {
+    "slug": "mgba",
+    "nom": "mGBA",
+    "famille": "Nintendo",
+    "site": "https://mgba.io/",
+    "depot": "https://github.com/mgba-emu/mgba",
+    "licence": "MPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Game Boy, GBC, GBA"
+  },
+  {
+    "slug": "mupen64plus",
+    "nom": "Mupen64Plus",
+    "famille": "Nintendo",
+    "site": "https://mupen64plus.org/",
+    "depot": "https://github.com/mupen64plus/mupen64plus-core",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Nintendo 64"
+  },
+  {
+    "slug": "nestopia",
+    "nom": "Nestopia UE",
+    "famille": "Nintendo",
+    "site": "https://github.com/0ldsk00l/nestopia",
+    "depot": "https://github.com/0ldsk00l/nestopia",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "NES / Famicom"
+  },
+  {
+    "slug": "snes9x",
+    "nom": "Snes9x",
+    "famille": "Nintendo",
+    "site": "https://www.snes9x.com/",
+    "depot": "https://github.com/snes9xgit/snes9x",
+    "licence": "Licence personnalisée à usage non commercial (voir le dépôt)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Super Nintendo"
+  }
+]
